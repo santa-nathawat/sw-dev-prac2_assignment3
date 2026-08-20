@@ -1,5 +1,5 @@
-import Banner from "../component/Banner";
-import Card from "../component/Card";
+import Banner from "../components/Banner";
+import Card from "../components/Card";
 import styles from "./page.module.css";
 
 export default function Home() {
